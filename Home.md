@@ -4,27 +4,28 @@
 
 This repository hosts the build, test and release scripts for OpenSearch and OpenSearch Dashboard distributions.
 
-[README](https://github.com/chawinphat/opensearch-build/blob/main/wiki/READ_ME.md)
+[Developer Guide](https://github.com/chawinphat/opensearch-build/wiki/DEVELOPER_GUIDE)
 \
-[Developer Guide](https://github.com/chawinphat/opensearch-build/blob/main/wiki/DEVELOP_GUIDE.md)
-\
-[Jenkins](https://github.com/chawinphat/opensearch-build/blob/main/wiki/jenkins.md)
+[Jenkins](https://github.com/chawinphat/opensearch-build/wiki/Jenkins)
 
-#### Docker: 
-- [CI](https://github.com/chawinphat/opensearch-build/blob/main/wiki/docker/ci.md)
-- [Release](https://github.com/chawinphat/opensearch-build/blob/main/wiki/docker/release.md)
+### Docker: 
 
-#### Scripts:
-- [Scripts](https://github.com/chawinphat/opensearch-build/blob/main/wiki/scripts/scripts.md)
-- [Components](https://github.com/chawinphat/opensearch-build/blob/main/wiki/scipts/scripts.md)
+- [CI](https://github.com/chawinphat/opensearch-build/wiki/ci)
+- [Release](https://github.com/chawinphat/opensearch-build/wiki/release)
 
-#### Workflows:
-- [Assemble Workflow](https://github.com/chawinphat/opensearch-build/blob/main/wiki/src/assemble-workflow.md)
-- [Build Workflow](https://github.com/chawinphat/opensearch-build/blob/main/wiki/src/build-workflow.md)
-- [Checkout Workflow](https://github.com/chawinphat/opensearch-build/blob/main/wiki/src/checkout-workflow.md)
-- [Manifests Workflow](https://github.com/chawinphat/opensearch-build/blob/main/wiki/src/manifests-workflow.md)
-- [Release Notes Workflow](https://github.com/chawinphat/opensearch-build/blob/main/wiki/src/release-notes-workflow.md)
-- [Sign Workflow](https://github.com/chawinphat/opensearch-build/blob/main/wiki/src/sign-workflow.md)
-- [Test Workflow](https://github.com/chawinphat/opensearch-build/blob/main/wiki/src/test-workflow.md)
-- [Validation Workflow](https://github.com/chawinphat/opensearch-build/blob/main/wiki/src/validation-workflow.md)
+### Scripts:
+
+- [Scripts](https://github.com/chawinphat/opensearch-build/wiki/scripts)
+- [Components](https://github.com/chawinphat/opensearch-build/wiki/components)
+
+### Workflows:
+
+- [Assemble Workflow](https://github.com/chawinphat/opensearch-build/wiki/assemble-workflow)
+- [Build Workflow](https://github.com/chawinphat/opensearch-build/wiki/build-workflow)
+- [Checkout Workflow](https://github.com/chawinphat/opensearch-build/wiki/checkout-workflow)
+- [Manifests Workflow](https://github.com/chawinphat/opensearch-build/wiki/manifests-workflow)
+- [Release Notes Workflow](https://github.com/chawinphat/opensearch-build/wiki/release-notes-workflow)
+- [Sign Workflow](https://github.com/chawinphat/opensearch-build/wiki/sign-workflow)
+- [Test Workflow](https://github.com/chawinphat/opensearch-build/wiki/test-workflow)
+- [Validation Workflow](https://github.com/chawinphat/opensearch-build/wiki/validation-workflow)
 
