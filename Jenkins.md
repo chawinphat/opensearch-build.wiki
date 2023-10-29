@@ -5,9 +5,9 @@
 
 ## Jenkinsfiles
 
-* [OpenSearch](./opensearch/)
-* [OpenSearch Dashboards](./opensearch-dashboards/)
-* [Docker](./docker/)
+* [OpenSearch](/jenkins/opensearch/)
+* [OpenSearch Dashboards](/jenkins/opensearch-dashboards/)
+* [Docker](/jenkins/docker/)
 
 
 ### Check for Build
